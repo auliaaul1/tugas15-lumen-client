@@ -15,6 +15,7 @@ class ItemController extends Controller
         $this->http = new Client([
             'base_uri' => 'https://dummyjson.com/',
             'timeout' => 10,
+            'verify' => false,
         ]);
     }
 

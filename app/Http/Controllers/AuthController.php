@@ -42,7 +42,10 @@ class AuthController extends Controller
             return redirect('/login');
         }
 
-        $client = new Client(['timeout' => 10]);
+        $client = new Client([
+            'timeout' => 10,
+            'verify' => false,
+        ]);
 
         try {
             $response = $client->post('https://dummyjson.com/auth/login', [
